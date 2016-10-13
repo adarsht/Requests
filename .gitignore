@@ -1,3 +1,5 @@
 _site
 badreport
 .vagrant
+config.bat
+node_modules
