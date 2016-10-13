@@ -4,3 +4,5 @@ tests/coverage/*
 # Ignore composer related files
 /composer.lock
 /vendor
+config.bat
+node_modules
